@@ -8,7 +8,7 @@ Updockly supports two primary deployment modes: **Standalone** and **Distributed
 In this mode, the Updockly Backend is deployed on the same server as the Docker engine you want to manage. The backend connects directly to the local Docker socket (or via a proxy).
 
 *   **Best for:** Single-server setups, home labs, local development.
-*   **Setup:** Follow the [Setup Guide](Setup.md). No additional agents are required.
+*   **Setup:** Follow the [Setup Guide](Setup). No additional agents are required.
 
 ### 2. Distributed Mode (Agent-based)
 To manage multiple Docker hosts from a single Updockly dashboard, you deploy the **Updockly Agent** on each remote server. The agent is a lightweight binary that connects back to your central Updockly server via HTTP/HTTPS/WebSocket.
