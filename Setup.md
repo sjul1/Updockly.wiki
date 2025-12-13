@@ -18,7 +18,7 @@ Create a `docker-compose.yml`:
 
 ```yaml
 services:
-  backend:
+  updockly-backend:
     image: sjul/updockly-api:latest
     restart: unless-stopped
     container_name: updockly-backend
@@ -30,12 +30,12 @@ services:
       postgres:
         condition: service_healthy
 
-  frontend:
+  updockly-frontend:
     image: sjul/updockly:latest
     restart: unless-stopped
     container_name: updockly-frontend
     depends_on:
-      - backend
+      - updockly-backend
     env_file:
       - .env
     ports:
@@ -71,7 +71,7 @@ Use the following `docker-compose.yml`:
 
 ```yaml
 services:
-  backend:
+  updockly-backend:
     image: sjul/updockly-api:latest
     restart: unless-stopped
     container_name: updockly-backend
@@ -85,12 +85,12 @@ services:
     env_file:
       - .env
 
-  frontend:
+  updockly-frontend:
     image: sjul/updockly:latest
     restart: unless-stopped
     container_name: updockly-frontend
     depends_on:
-      - backend
+      - updockly-backend
     volumes:
       - certs:/etc/updockly/certs
     env_file:
