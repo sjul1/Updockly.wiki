@@ -4,16 +4,16 @@ Updockly is a self-hosted dashboard for monitoring and managing Docker workloads
 
 ## Start Here
 
-1. Deploy the Updockly server: [[1.-Setup|Setup]]
-2. (Optional) Add remote hosts: [[2.-Agent-Deployment|Agent Deployment]]
-3. Secure agent traffic and handle CA trust: [[3.-Certificate-Management|Certificate Management]]
+1. Deploy the Updockly server: [[Setup]]
+2. (Optional) Add remote hosts: [[Agent Deployment]]
+3. Secure agent traffic and handle CA trust: [[Certificate Management]]
 
 ## Guides
 
-- [[1.-Setup|Setup (Docker Compose)]]
-- [[2.-Agent-Deployment|Agent Deployment (multi-host)]]
-- [[3.-Certificate-Management|Certificate Management (TLS/CA)]]
-- [[4.-Troubleshooting|Troubleshooting]]
+- [[Setup|Setup (Docker Compose)]]
+- [[Agent Deployment|Agent Deployment (multi-host)]]
+- [[Certificate Management|Certificate Management (TLS/CA)]]
+- [[Troubleshooting|Troubleshooting]]
 
 ## Safety Notes
 

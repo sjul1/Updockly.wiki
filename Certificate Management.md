@@ -62,7 +62,7 @@ If you mapped a volume for certificates (as recommended in the Setup Guide), the
 
 ## Configuring the Agent
 
-Once you have the `ca.crt`, follow [[2.-Agent-Deployment|Agent Deployment]] to configure the agent to use it.
+Once you have the `ca.crt`, follow [[Agent Deployment]] to configure the agent to use it.
 
 ```yaml
 services:

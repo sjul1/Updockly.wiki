@@ -8,7 +8,7 @@ Use agents to manage multiple Docker hosts from a single Updockly dashboard. Dep
 In this mode, the Updockly Backend is deployed on the same server as the Docker engine you want to manage. The backend connects directly to the local Docker socket (or via a proxy).
 
 *   **Best for:** Single-server setups, home labs, local development.
-*   **Setup:** Follow [[1.-Setup|Setup]]. No additional agents are required.
+*   **Setup:** Follow [[Setup]]. No additional agents are required.
 
 ### 2. Distributed Mode (Agent-based)
 To manage multiple Docker hosts from a single Updockly dashboard, you deploy the **Updockly Agent** on each remote server. The agent is a lightweight binary that connects back to your central Updockly server via HTTP/HTTPS/WebSocket.
@@ -20,7 +20,7 @@ To manage multiple Docker hosts from a single Updockly dashboard, you deploy the
 ## Deploying an Agent
 
 ### Prerequisites
-1.  A running Updockly Server (see [[1.-Setup|Setup]]).
+1.  A running Updockly Server (see [[Setup]]).
 2.  Docker installed on the remote host.
 
 ### Step 1: Generate an Agent Token
@@ -85,7 +85,7 @@ docker run -d --name updockly-agent \
 
 ### TLS / Self-Signed Certificates
 If your Updockly Server is running with self-signed certificates (common in internal setups), the agent will refuse to connect by default. You must provide the Root CA certificate to the agent.
-See [[3.-Certificate-Management|Certificate Management]].
+See [[Certificate Management]].
 
 1.  **Download the CA Certificate**: In the Updockly Dashboard, on the Agents page, there is often a link to download the `ca.crt` (if configured). Alternatively, copy it from your server.
 2.  **Mount the Certificate**: Update your `docker-compose.yml`:

@@ -155,5 +155,5 @@ volumes:
 
 ## Next Steps
 
-- Add remote hosts: [[2.-Agent-Deployment|Agent Deployment]]
-- Configure TLS/CA trust: [[3.-Certificate-Management|Certificate Management]]
+- Add remote hosts: [[Agent Deployment]]
+- Configure TLS/CA trust: [[Certificate Management]]
