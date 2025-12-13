@@ -85,7 +85,7 @@ docker run -d --name updockly-agent \
 
 ### TLS / Self-Signed Certificates
 If your Updockly Server is running with self-signed certificates (common in internal setups), the agent will refuse to connect by default. You must provide the Root CA certificate to the agent.
-See [[Certificate Management]].
+See [[Certificate-Management|Certificate Management]].
 
 1.  **Download the CA Certificate**: In the Updockly Dashboard, on the Agents page, there is often a link to download the `ca.crt` (if configured). Alternatively, copy it from your server.
 2.  **Mount the Certificate**: Update your `docker-compose.yml`:
@@ -107,7 +107,7 @@ services:
 
 ### Environment Variables Reference
 
-See [[Environment Variables]] for a shared reference table.
+See [[Environment-Variables|Environment Variables]] for a shared reference table.
 
 ## Network Notes
 

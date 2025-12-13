@@ -5,7 +5,7 @@
 - Confirm `UPDOCKLY_SERVER` is reachable from the agent host (DNS, routing, firewall).
 - Verify you’re using the correct scheme/port (for TLS typically `https://...:8443`).
 - Re-check the token in `UPDOCKLY_AGENT_TOKEN` (typos are common).
-- If using self-signed TLS, mount `ca.crt` and set `UPDOCKLY_CA_CERT` (see [[Certificate Management]]).
+- If using self-signed TLS, mount `ca.crt` and set `UPDOCKLY_CA_CERT` (see [[Certificate-Management|Certificate Management]]).
 
 ## TLS errors (x509 / unknown authority)
 
