@@ -12,7 +12,7 @@ Updockly is a self-hosted dashboard for monitoring and managing Docker workloads
 
 - [[Setup (Docker Compose)|Setup]]
 - [[Agent Deployment (multi-host)|Agent-Deployment]]
-- [[Certificate-Management|Certificate Management (TLS/CA)]]
+- [[Certificate Management (TLS/CA)|Certificate-Management]]
 - [[Troubleshooting|Troubleshooting]]
 
 ## Safety Notes

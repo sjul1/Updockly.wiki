@@ -148,12 +148,12 @@ volumes:
 
 ## Ports
 
-| Component | Default | Notes |
-| --- | --- | --- |
-| Frontend (HTTP) | `5174 -> 8080` | UI |
-| Frontend (TLS) | `5175 -> 8443` | Used for TLS setups / agent connectivity |
+| Component       | Default        | Notes                                    |
+| --------------- | -------------- | ---------------------------------------- |
+| Frontend (HTTP) | `5174 -> 8080` | UI                                       |
+| Frontend (TLS)  | `5175 -> 8443` | Used for TLS setups / agent connectivity |
 
 ## Next Steps
 
-- Add remote hosts: [[Agent-Deployment|Agent Deployment]]
-- Configure TLS/CA trust: [[Certificate-Management|Certificate Management]]
+- Add remote hosts: [[Agent Deployment|Agent-Deployment]]
+- Configure TLS/CA trust: [[Certificate Management|Certificate-Management]]
