@@ -1,6 +1,6 @@
 # Environment Variables
 
-This page is aligned with the repo’s `.env.example` and the backend config loader.
+This page is the complete list of available environment variables.
 
 ## Server (Backend + Frontend)
 
